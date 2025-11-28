@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 1; padding: 0; backgroundcolor:"pink"    font-family: Arial, sans-serif; }
+.container { max-width: 1000px; margin: 20px auto; padding: 10px; backgroundcolor:"blue"; }
+nav { width: 100%; padding: 12px 16px; background: #222; color: #b3cf15ff; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap:10px; }
+nav h2 { margin: 0; font-size: 20px; color: #fff; }
+nav .nav-links { display:flex; gap: 12px; align-items:center; }
+nav a { color: #bcd4ff; text-decoration: none; padding: 6px 8px; border-radius: 6px; }
+nav a:hover { background: rgba(255,255,255,0.04); }
+.btn { padding: 8px 12px; border-radius: 6px; border: none; cursor: pointer; }
+.form { max-width: 480px; margin: 20px auto; padding: 16px; backgroundcolor:"yellow"  ;                  border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,0.05); background: #fff; }
+.form input, .form textarea { width: 100%; padding: 8px 10px; margin: 8px 0; border: 1px solid #ddd; border-radius: 6px; }
+.header-row { display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px; flex-wrap:wrap; gap:8px; }
+.table { width:100%; border-collapse: collapse; }
+.table th, .table td { padding: 12px; border: 1px solid #eee; text-align: left; }
+@media (max-width: 600px) {
+  .table thead { display: none; }
+  .table tr { display: block; margin-bottom: 12px; border: 1px solid #e6c50fff; border-radius: 8px; padding: 8px; }
+  .table td { display: block; padding: 6px 8px; }
+}
